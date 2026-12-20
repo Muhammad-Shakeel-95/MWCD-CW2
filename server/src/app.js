@@ -1,6 +1,5 @@
 // Composes the business components into one REST API.
 import express from 'express';
-import cors from 'cors';
 import path from 'node:path';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -16,7 +15,6 @@ import * as notifications from './components/notifications/routes.js';
 
 export function createApp(db) {
   const app = express();
-  app.use(cors());
   app.use(express.json({ limit: '1mb' }));
 
   app.get('/api/health', (req, res) => res.json({ ok: true, service: 'asterion-nexus' }));
