@@ -1,0 +1,23 @@
+{
+  "name": "asterion-nexus-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Asterion Nexus REST API (CW2) - Express + SQLite, one module per business component",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "reset-db": "node src/resetDb.js",
+    "test": "node --test --test-concurrency=1 test/"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.0"
+  }
+}
